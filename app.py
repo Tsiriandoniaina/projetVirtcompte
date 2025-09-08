@@ -86,7 +86,7 @@ def index():
                     <input type="email" id="email" name="email">
                 </div>
                 <div class="form-group">
-                    <label for="poste">Poste:</label>
+                    <label for="poste">Parcours:</label>
                     <input type="text" id="poste" name="poste">
                 </div>
                 <button type="submit">Ajouter</button>
@@ -103,7 +103,7 @@ def index():
                         <th>Prénom</th>
                         <th>Matricule</th>
                         <th>Email</th>
-                        <th>Poste</th>
+                        <th>Parcours</th>
                         <th>Date création</th>
                         <th>Actions</th>
                     </tr>
