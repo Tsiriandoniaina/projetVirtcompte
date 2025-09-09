@@ -41,7 +41,7 @@ def index():
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Gestion Employés - CRUD</title>
+        <title>VirtCompte mini projet</title>
         <style>
             body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
             .container { max-width: 1200px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
@@ -67,7 +67,7 @@ def index():
             <h1>🏢 Liste de nos groups</h1>
             <div id="message"></div>
             
-            <h2>➕ Ajouter Les membre de Membres</h2>
+            <h2>➕ Ajouter Les membre</h2>
             <form id="employeeForm">
                 <div class="form-group">
                     <label for="nom">Nom:</label>
@@ -93,7 +93,7 @@ def index():
                 <button type="button" onclick="resetForm()">Annuler</button>
             </form>
 
-            <h2>📋 Liste des employés</h2>
+            <h2>📋 Liste des Membres</h2>
             <button onclick="loadEmployees()" style="margin-bottom: 15px;">🔄 Actualiser</button>
             <table id="employeesTable">
                 <thead>
