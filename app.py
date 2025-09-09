@@ -67,7 +67,7 @@ def index():
             <h1>🏢 Liste de nos groups</h1>
             <div id="message"></div>
             
-            <h2>➕ Ajouter Les membre</h2>
+            <h2>➕ Ajouter Les membres</h2>
             <form id="employeeForm">
                 <div class="form-group">
                     <label for="nom">Nom:</label>
